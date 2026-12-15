@@ -4,7 +4,7 @@ import datetime
 import os
 import stdiomask
 
-path = r"C:\Users\hp\Bank_management\bank system\database\admin.json"
+path = r"C:\baank_management\bank_managment\database\admin.json"
 path1 = os.path.join(path)
 
 try:
