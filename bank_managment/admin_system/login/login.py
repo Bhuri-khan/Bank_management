@@ -1,5 +1,5 @@
 import json
-path=r"C:\Users\hp\Bank_management\bank system\database\admin.json"
+path=r"C:\baank_management\bank_managment\database\admin.json"
 class Login:
     def login(self):
         try:
@@ -27,5 +27,5 @@ class Login:
             
         except Exception as e:
             print("error : ",e)
-ob=Login()
-ob.login()
+# ob=Login()
+# ob.login()

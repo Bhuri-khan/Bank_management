@@ -2,11 +2,11 @@ import json
 import os
 import datetime
 
-path=r"C:\Users\AFREEN\Desktop\bank_managment\bank_managment\database\bank.json"
+path=r"C:\baank_management\bank_managment\database\account.json"
 bank=os.path.join(path)
-path1=r"C:\Users\AFREEN\Desktop\bank_managment\bank_managment\logs\error.log"
+path1=r"C:\baank_management\bank_managment\loggs\error.log"
 error=os.path.join(path1)
-path2=r"C:\Users\AFREEN\Desktop\bank_managment\bank_managment\logs\history.json"
+path2=r"C:\Users\AFREEN\Desktop\baank_managment\bank_managment\logs\history.json"
 history=os.path.join(path2)
 
 class Deposit:
